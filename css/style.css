@@ -1,0 +1,210 @@
+@font-face {
+    font-family: "Lovers Quarrel";
+    src: url('../assets/fonts/LoversQuarrel-Regular.ttf');
+}
+
+/*body{
+    display: flex;
+    flex-direction: column;
+}*/
+.header{
+    display: flex;
+    /*grid-template-columns: 2fr 1fr;*/
+    align-items: center;
+         gap: 100px;
+         flex-direction: row;   
+         /*min-width: 100vw;*/
+}
+
+.name-title{
+
+    flex-grow: 1;
+    display: flex row;
+     align-items: center;
+    text-align: center}
+    
+      
+      /* gap: 10px;*/
+
+.contact {
+display:flex;
+flex-direction: row;
+align-items: center;
+background-color: rgb(218, 208, 208);
+padding: 0.5ch;
+border-radius:20px;
+
+}
+
+.profile{
+      display: flex;
+    gap: 30px;
+    background-color: beige;
+  /*display: grid;
+    grid-template-columns: 2fr 1fr;
+    align-items: center;
+    gap: 10px;*/
+
+}
+.photo{
+   display: flex row;
+     align-items: center;
+      margin:15px;
+      border: 1px solid green;
+     border-radius:20px;
+     padding: 0.5em;
+}
+
+.intro div {
+   display: flex row;
+align-items: center;}
+
+.autres{
+    display: flex;
+  /*grid-template-columns: repeat(3, 1fr);*/
+  gap: 30px;
+  margin-top: 5px;
+  column-rule: solid 8px;
+  
+}
+.competence{
+     border-right: 1px solid;
+     column-rule: solid 8px;
+     padding: 1em;
+     margin-top: 5px;
+
+}
+.discription{
+  display: grid;
+
+    border: 2px solid rgb(13, 78, 24);
+  border-radius: 18px;
+  
+}
+.projet{
+    display: grid;
+    grid-template-columns: 20fr 1fr;
+    background-color: lightblue;
+    border-radius: 18px 18px 0 0 ;  
+    padding: 0.5em;
+   
+}
+p{
+ padding: 0.3em;
+}
+.fonctionnalite{
+    display: flex;
+    background-color: beige;
+    flex-direction: column;
+    justify-content: start;
+    border: 2px solid rgb(13, 78, 24);
+    border-radius: 18px;
+    margin-top: 20px;   
+}
+.element{
+    background-color:rgb(222, 236, 20);
+   
+    border-radius: 18px 18px 0 0 ;
+    padding: 0.5em;
+}
+
+
+
+/*.date{
+    margin-left: 90%;
+}*/
+h1{
+    color: rgb(26, 78, 46);
+      font-size: 4em;
+       font-family:"Lovers Quarrel";
+    text-shadow:darkcyan 0.1em 0.1em 0.1em;
+    /*font-weight: bold;  */ 
+}
+h2{
+    color: rgb(118, 165, 42);
+    
+    
+}
+h3{
+    color: green; 
+   
+   font-style: italic;
+    
+}
+p{
+    font-style: oblique;
+    /*color: darkcyan;*/
+    text-shadow:darkcyan 0.1em 0.1em 0.1em,
+    gold 0.1em 0.1em 0.1em
+
+}
+nav{
+    background-color: rgb(173, 221, 230);
+}
+ul>li{
+    color: magenta;
+}
+ul>ul>li{
+    color: red;
+    list-style: 'x';
+}
+.gras{
+    font-weight: bold;
+    font-style: normal;
+    color: crimson;
+    text-decoration: underline;
+}
+#img-portrait{
+    height: 10em;
+    border-radius: 1em;
+}
+
+a{
+    text-decoration: none;
+    color: darkcyan;
+    display: block;
+}
+a[href=""]{
+    color: cyan;
+}
+a[target]{
+    font-weight: bold;
+}
+a:hover{
+    color: rgb(226, 43, 180);
+    text-decoration: underline;
+     background-color: lightgreen;
+}
+a:visited{
+    color: blue;
+   
+}
+
+/*a::before{
+    content: "☼";
+    font-size: 15px;
+}*/
+p::selection{
+    background-color: blue;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+/*section{
+    background-color: aqua;
+}*/
+section>header>img
+
+section>header{
+    border: 5px dotted hotpink;
+}
+
+@media screen and (max-width:640){
+    header {flex-direction: column;}
+}
+&::before{
+    content: 'etoil';
+    font-size: ;
+}
+selection::after{
+    border: ;
+}
